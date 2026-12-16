@@ -1,9 +1,9 @@
-## Hello, I'm Ahqan Bibi!
+## Hello, I'm Ahqan Bibi!👋
 I am a computer science student with an interest in technology and web development.
 
 I have recently completed my Intermediate in Computer Science (ICS).🎓
-
-## My Interests:
+## My Interest
+<h2><span style="color: purple;">My Interest </span></h2>
 .Web Development
 .Programming
 .Front-End Development
